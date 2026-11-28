@@ -273,7 +273,7 @@ body.photo #ui,body.photo #prompt{opacity:0;transition:opacity .3s}
     </div>
     <div class="col r">
       <div class="tools">
-        <button class="chip glass stampchip" id="btnPass" type="button">여권 <b id="passN">0/37</b></button>
+        <button class="chip glass stampchip" id="btnPass" type="button">여권 <b id="passN">0/41</b></button>
         <button class="tool glass" id="btnMap" type="button">지도</button>
         <button class="tool glass" id="btnDrone" type="button" aria-pressed="false">드론</button>
         <button class="tool glass" id="btnSnd" type="button" aria-pressed="true">소리</button>
@@ -313,7 +313,7 @@ body.photo #ui,body.photo #prompt{opacity:0;transition:opacity .3s}
   <div class="card" style="max-width:460px">
     <div class="hd"><div><small>WORLD CULTURE FESTIVAL</small><h2>세계 문화 축제 광장</h2></div></div>
     <div class="bd intro">
-      <p style="margin-top:0">37개 나라 부스마다 그 나라만의 체험이 기다리는 축제장이에요. 바틱을 물들이고, 하카를 추고, 게르를 짓고, 옷을 입어 보고, 음식을 만들어요. 친구들에게 보일 모습과 이름표 색을 고르고, 내 이름을 써요.</p>
+      <p style="margin-top:0">41개 나라 부스마다 그 나라만의 체험이 기다리는 축제장이에요. 바틱을 물들이고, 하카를 추고, 게르를 짓고, 옷을 입어 보고, 음식을 만들어요. 친구들에게 보일 모습과 이름표 색을 고르고, 내 이름을 써요.</p>
       <p class="label">모습</p><div class="opts" id="optEmo"></div>
       <p class="label">옷 색</p><div class="opts" id="optShirt"></div>
       <p class="label">머리 색</p><div class="opts" id="optHair"></div>
@@ -330,7 +330,7 @@ body.photo #ui,body.photo #prompt{opacity:0;transition:opacity .3s}
     <div class="hd"><div><small>HOW TO PLAY</small><h2>지구촌 여권 투어</h2></div><button class="x" data-close="helpM" type="button">닫기</button></div>
     <div class="bd intro">
       <ol>
-        <li>잔디밭을 둘러싼 천막 거리에 <b>아시아·오세아니아·아메리카·아프리카·유럽</b> 부스 37곳이 있어요.</li>
+        <li>잔디밭을 둘러싼 천막 거리에 <b>아시아·오세아니아·아메리카·아프리카·유럽</b> 부스 41곳이 있어요.</li>
         <li>부스 앞에 서면 직원이 그 나라 말로 인사해요. <b>들어가기</b>(E)를 눌러요.</li>
         <li>부스마다 그 나라만의 <b>대표 체험</b>(바틱 물들이기, 하카, 게르 짓기, 히에로글리프 이름 쓰기 등)과 <b>옷 · 음식 · 문화</b>를 모두 하면 여권 스탬프를 받아요. 만든 작품은 여권에 모이고, 입은 옷과 음식은 친구들에게도 보여요.</li>
         <li><b>부스 안내도</b>나 <b>지도</b>에서 나라를 누르면 바닥에 길이 그려지고 그곳까지 걸어가요.</li>
@@ -400,6 +400,22 @@ const RAW=[
  ['델','허리에 긴 띠를 두르는 넉넉한 겉옷이에요. 추운 초원에서는 이불 대신 덮기도 하고, 말을 탈 때도 편해요.','#2B6CB0','sash','#F2C14E'],
  ['호쇼르','다진 양고기와 양파를 밀가루 피에 넣고 납작하게 빚어 기름에 튀긴 몽골식 만두예요. 나담 축제 때 꼭 먹어요.',['밀가루 피','다진 양고기','양파']],
  ['Сайн байна уу','Сайн байна уу','사인 바이노 · 안녕하세요','mn-MN','초원을 옮겨 다니며 사는 사람들은 조립식 둥근 집 게르에서 지내요. 여름 축제 나담에서는 씨름, 말 경주, 활쏘기를 겨뤄요.','나담 축제의 세 종목이 아닌 것은?',['씨름','말 경주','수영'],2]],
+['uz','우즈베키스탄','Uzbekistan','as',['h',['#0099B5','#FFFFFF','#1EB53A'],[['rect','#CE1126',0,.315,1,.035],['rect','#CE1126',0,.65,1,.035],['disc','#FFFFFF',.14,.165,.1],['disc','#0099B5',.165,.165,.085],['star','#FFFFFF',.27,.1,.035],['star','#FFFFFF',.33,.1,.035],['star','#FFFFFF',.27,.2,.035],['star','#FFFFFF',.33,.2,.035]]],
+ ['차판과 도프','솜을 넣어 누빈 긴 겉옷 차판에 수놓은 모자 도프를 써요. 실을 먼저 물들여 짜는 이카트 천은 무늬 가장자리가 구름처럼 번져 보여요.','#1F5FA8','topi','#1D2433'],
+ ['플로프','무쇠솥 카잔에 양고기, 양파, 노란 당근을 볶고 쌀을 올려 지은 밥이에요. 잔치와 명절에 큰 솥 하나로 온 마을이 나눠 먹어요.',['쌀','양고기','노란 당근','양파']],
+ ['Assalomu alaykum','Assalomu alaykum','앗살로무 알라이쿰 · 안녕하세요','uz-UZ','사마르칸트와 부하라는 동서양을 잇던 비단길의 큰 도시였어요. 사마르칸트 레기스탄 광장에는 푸른 타일로 꾸민 옛 학교 세 채가 마주 서 있어요.','사마르칸트와 부하라가 있던 옛 무역로의 이름은?',['비단길','소금길','얼음길'],0]],
+['kz','카자흐스탄','Kazakhstan','as',['h',['#00AFCA'],[['disc','#FEC50C',.5,.42,.2],['rect','#FEC50C',.04,.08,.05,.84]]],
+ ['샤판','넉넉한 긴 겉옷 샤판에는 숫양의 뿔을 닮은 빙글 말린 무늬를 수놓아요. 남자는 펠트 모자를 쓰고, 신부는 높고 뾰족한 모자 사우켈레를 써요.','#1B6FA8','topi','#F2C14E'],
+ ['바우르삭','밀가루 반죽을 부풀려 기름에 튀긴 동글동글한 빵이에요. 잔칫상에 빠지지 않고, 우유를 넣은 차와 함께 먹어요.',['밀가루','우유','이스트','기름']],
+ ['Сәлеметсіз бе','Сәлеметсіз бе','살레메트시즈 베 · 안녕하세요','kk-KZ','카자흐스탄은 세계에서 아홉 번째로 넓은 나라이고, 바다와 닿지 않은 나라 가운데 가장 커요. 넓은 초원에서 말을 타고 독수리와 함께 사냥하는 전통이 있어요.','카자흐스탄의 사냥꾼이 함께 사냥하는 새는?',['검독수리','펭귄','참새'],0]],
+['kg','키르기스스탄','Kyrgyzstan','as',['h',['#E8112D'],[['disc','#FFEF00',.5,.5,.26],['ring','#E8112D',.5,.5,.13],['ring','#E8112D',.5,.5,.07]]],
+ ['차판과 악 칼팍','누빈 긴 겉옷 차판에 흰 양털 펠트로 만든 높은 모자 악 칼팍을 써요. 악 칼팍은 눈 덮인 산봉우리를 닮았어요.','#7A2230','topi','#FFFFFF'],
+ ['베시바르막','푹 삶은 고기를 잘게 썰어 국수 위에 올린 음식이에요. 이름은 "다섯 손가락"이라는 뜻으로, 옛날에는 손으로 먹었어요.',['양고기','밀가루 국수','양파']],
+ ['Саламатсызбы','Саламатсызбы','살라맛스즈브 · 안녕하세요','ky-KG','키르기스스탄은 나라 대부분이 톈산산맥의 높은 산이에요. 영웅의 이야기를 노래하는 서사시 「마나스」는 세계에서 가장 긴 서사시 가운데 하나로 꼽혀요.','키르기스스탄의 긴 영웅 서사시의 이름은?',['마나스','심청전','오디세이'],0]],
+['tj','타지키스탄','Tajikistan','as',['h',['#CC0000','#FFFFFF','#FFFFFF','#006600'],[['star','#F8C300',.5,.5,.13]]],
+ ['차칸 옷','해와 꽃 무늬를 여러 빛깔 실로 큼직하게 수놓은 긴 원피스예요. 같은 무늬를 수놓은 모자와 바지를 함께 갖춰요.','#C2323B','sash','#F2C14E'],
+ ['쿠루토브','말린 요구르트 쿠루트를 물에 풀고, 결이 있는 빵을 찢어 넣은 뒤 채소를 올려요. 큰 그릇 하나에 담아 여럿이 손으로 함께 먹어요.',['쿠루트','파티르 빵','양파','토마토']],
+ ['Салом','Салом','살롬 · 안녕하세요','tg-TJ','타지키스탄은 땅의 90%가 넘게 산이에요. "세계의 지붕"이라 불리는 파미르고원이 있고, 봄의 새해 나브루즈를 크게 축하해요.','"세계의 지붕"이라 불리는 타지키스탄의 고원은?',['파미르고원','개마고원','데칸고원'],0]],
 ['jp','일본','Japan','as',['h',['#FFFFFF'],[['disc','#BC002D',.5,.5,.3]]],
  ['유카타','얇은 면으로 만든 가벼운 기모노예요. 여름 마쓰리나 불꽃놀이에 갈 때 입고, 허리에 오비라는 띠를 묶어요.','#3D5A99','band','#F28FB1'],
  ['오니기리','밥을 세모나 동그랗게 뭉치고 김을 감은 주먹밥이에요. 안에 매실장아찌(우메보시)나 연어 같은 속을 넣어요.',['밥','소금','우메보시','김']],
@@ -814,8 +830,8 @@ flat(SG,9,30,STONE,0,.014,40);
 
 // ---- tent slots ----
 const PITCH=3.3;const segs=[
- {a:[-4,23],b:[-27,23],f:[0,-1]},{a:[-31,19],b:[-31,-19],f:[1,0]},{a:[-27,-23],b:[-8,-23],f:[0,1]},
- {a:[8,-23],b:[27,-23],f:[0,1]},{a:[31,-19],b:[31,19],f:[-1,0]},{a:[27,23],b:[4,23],f:[0,-1]}];
+ {a:[-4,23],b:[-27.3,23],f:[0,-1]},{a:[-31,19.9],b:[-31,-19.9],f:[1,0]},{a:[-27,-23],b:[-8,-23],f:[0,1]},
+ {a:[8,-23],b:[27,-23],f:[0,1]},{a:[31,-19.9],b:[31,19.9],f:[-1,0]},{a:[27.3,23],b:[4,23],f:[0,-1]}];
 const slots=[];segs.forEach(s=>{const dx=s.b[0]-s.a[0],dz=s.b[1]-s.a[1],L=Math.hypot(dx,dz),n=Math.floor(L/PITCH);for(let i=0;i<n;i++){const t=(i+.5)*PITCH/L;slots.push({x:s.a[0]+dx*t,z:s.a[1]+dz*t,f:s.f});}});
 const seq=[];CT_ORDER.forEach(k=>{seq.push({gate:k});C.filter(c=>c.ct===k).forEach(c=>seq.push({c}));});seq.push({svc:'info'},{svc:'rest'});
 const booths=[],gates=[],svcs=[];
@@ -2431,10 +2447,10 @@ ST.stitch=(c,K)=>{const CX=540,CY=345,pal=c.palette,need=c.need||16,P=[];let col
   for(let k=0;k<4;k++){const a=k/4*6.283,x=Math.cos(a)*176,y=Math.sin(a)*160;add(x,y,20,12,a,'petal');add(x+Math.cos(a)*26,y+Math.sin(a)*26,10,10,0,'in');}
   const sp=i=>[150,130+i*62];
   function art(g,x,y,s){g.save();g.translate(x,y);g.scale(s,s);g.translate(-CX,-CY);const R0=232;shadowE(g,CX+8,CY+R0+14,R0,16,.3);g.fillStyle='#b9844a';g.beginPath();g.arc(CX,CY,R0+16,0,7);g.fill();g.fillStyle='#8a5a2e';g.beginPath();g.arc(CX,CY,R0+6,0,7);g.fill();g.fillStyle='#b9844a';rr(g,CX-16,CY-R0-34,32,26,6);g.fill();
-    const cg=g.createRadialGradient(CX-60,CY-60,30,CX,CY,R0);cg.addColorStop(0,'#26262c');cg.addColorStop(1,'#101014');g.fillStyle=cg;g.beginPath();g.arc(CX,CY,R0,0,7);g.fill();g.save();g.beginPath();g.arc(CX,CY,R0,0,7);g.clip();g.strokeStyle='rgba(255,255,255,.035)';g.lineWidth=1;for(let i=-R0;i<R0;i+=5){g.beginPath();g.moveTo(CX+i,CY-R0);g.lineTo(CX+i,CY+R0);g.moveTo(CX-R0,CY+i);g.lineTo(CX+R0,CY+i);g.stroke();}
+    const cg=g.createRadialGradient(CX-60,CY-60,30,CX,CY,R0);cg.addColorStop(0,(c.cloth||['#26262c'])[0]);cg.addColorStop(1,(c.cloth||[0,'#101014'])[1]);g.fillStyle=cg;g.beginPath();g.arc(CX,CY,R0,0,7);g.fill();g.save();g.beginPath();g.arc(CX,CY,R0,0,7);g.clip();g.strokeStyle='rgba(255,255,255,.035)';g.lineWidth=1;for(let i=-R0;i<R0;i+=5){g.beginPath();g.moveTo(CX+i,CY-R0);g.lineTo(CX+i,CY+R0);g.moveTo(CX-R0,CY+i);g.lineTo(CX+R0,CY+i);g.stroke();}
     g.strokeStyle='#3f7a3a';g.lineWidth=5;g.lineCap='round';for(let k=0;k<4;k++){const a=k/4*6.283+.785;g.beginPath();g.moveTo(CX+Math.cos(a)*84,CY+Math.sin(a)*80);g.quadraticCurveTo(CX+Math.cos(a+.25)*120,CY+Math.sin(a+.25)*112,CX+Math.cos(a)*158,CY+Math.sin(a)*140);g.stroke();}
     P.forEach(p=>{g.save();g.translate(p.x,p.y);g.rotate(p.rot);if(p.f>0){g.save();g.beginPath();g.ellipse(0,0,p.rx,p.ry,0,0,7);g.clip();g.fillStyle=mixCol(p.c,'#000000',.25);g.fillRect(-p.rx,-p.ry,p.rx*2,p.ry*2);const n=Math.ceil(p.rx*2/3.2),m=Math.ceil(n*p.f);g.lineWidth=2.6;for(let i=0;i<m;i++){g.strokeStyle=i%3===0?lighten(p.c,.3):i%3===1?p.c:mixCol(p.c,'#000000',.12);const xx=-p.rx+i*3.2;g.beginPath();g.moveTo(xx,-p.ry);g.lineTo(xx+2,p.ry);g.stroke();}g.restore();if(p.f>=1){g.strokeStyle=lighten(p.c,.45);g.lineWidth=1.6;g.beginPath();g.ellipse(0,0,p.rx,p.ry,0,0,7);g.stroke();}}
-      else{g.setLineDash([4,4]);g.strokeStyle='rgba(255,255,255,.6)';g.lineWidth=1.6;g.beginPath();g.ellipse(0,0,p.rx,p.ry,0,0,7);g.stroke();g.setLineDash([]);}g.restore();});g.restore();g.restore();}
+      else{g.setLineDash([4,4]);g.strokeStyle=c.dash||'rgba(255,255,255,.6)';g.lineWidth=1.6;g.beginPath();g.ellipse(0,0,p.rx,p.ry,0,0,7);g.stroke();g.setLineDash([]);}g.restore();});g.restore();g.restore();}
   K.setFinal((g,x,y,r)=>art(g,x,y,r/250));
   const cnt=()=>P.filter(p=>p.c).length,cols=()=>new Set(P.filter(p=>p.c).map(p=>p.c)).size;
   return {hint(){if(fin)return null;if(cnt()>=3&&cols()<2)return {k:'tap',a:sp((col+1)%pal.length)};const p=P.find(q=>!q.c);return p?{k:'tap',a:[p.x,p.y]}:null;},
@@ -2449,7 +2465,7 @@ ST.stitch=(c,K)=>{const CX=540,CY=345,pal=c.palette,need=c.need||16,P=[];let col
       if(!fin)kPill(g,'꽃잎을 눌러 수놓기 '+cnt()+' / '+need+'  ·  쓴 색 '+cols()+' / 4',540,60,23);}};};
 // ---- paint: free or symmetric painting on a shaped base ----
 ST.paint=(c,K)=>{const S0=520,OX=250,OY=96,sym=c.sym||0,shape=c.shape||'round',pal=c.palette,A=mkCanvas(S0,S0),ag=A.getContext('2d'),O=mkCanvas(S0,S0),og=O.getContext('2d');let col=0,last=null,len=0,used=new Set(),fin=false,size=c.brush||16;const need=c.need||2200;
-  const sw=i=>[870,150+i*56],path=(g)=>{g.beginPath();if(shape==='egg'){g.moveTo(260,26);g.bezierCurveTo(420,26,470,250,470,330);g.bezierCurveTo(470,440,380,500,260,500);g.bezierCurveTo(140,500,50,440,50,330);g.bezierCurveTo(50,250,100,26,260,26);}else if(shape==='mask'){g.moveTo(30,200);g.bezierCurveTo(30,90,170,90,260,150);g.bezierCurveTo(350,90,490,90,490,200);g.bezierCurveTo(490,330,400,400,330,360);g.bezierCurveTo(290,330,275,290,260,290);g.bezierCurveTo(245,290,230,330,190,360);g.bezierCurveTo(120,400,30,330,30,200);}else g.arc(260,260,250,0,7);g.closePath();};
+  const sw=i=>[870,150+i*56],path=(g)=>{g.beginPath();if(shape==='egg'){g.moveTo(260,26);g.bezierCurveTo(420,26,470,250,470,330);g.bezierCurveTo(470,440,380,500,260,500);g.bezierCurveTo(140,500,50,440,50,330);g.bezierCurveTo(50,250,100,26,260,26);}else if(shape==='mask'){g.moveTo(30,200);g.bezierCurveTo(30,90,170,90,260,150);g.bezierCurveTo(350,90,490,90,490,200);g.bezierCurveTo(490,330,400,400,330,360);g.bezierCurveTo(290,330,275,290,260,290);g.bezierCurveTo(245,290,230,330,190,360);g.bezierCurveTo(120,400,30,330,30,200);}else if(shape==='rug'){g.rect(14,14,492,492);}else g.arc(260,260,250,0,7);g.closePath();};
   function dab(x,y){const n=sym||1;for(let k=0;k<n;k++){for(const m of (sym?[1,-1]:[1])){const a=k/n*6.283,dx=x-260,dy=(y-260)*m,px=260+dx*Math.cos(a)-dy*Math.sin(a),py=260+dx*Math.sin(a)+dy*Math.cos(a);if(c.powder){for(let q=0;q<7;q++){ag.fillStyle=q%3?pal[col]:lighten(pal[col],.3);ag.fillRect(px+R(-size,size)*.6,py+R(-size,size)*.6,2.6,2.6);}}else{ag.fillStyle=pal[col];ag.beginPath();ag.arc(px,py,size/2,0,7);ag.fill();}}}}
   function line(a,b){const d=Math.hypot(b[0]-a[0],b[1]-a[1]),n=Math.max(1,Math.ceil(d/(c.powder?3:2)));for(let i=0;i<=n;i++)dab(a[0]+(b[0]-a[0])*i/n,a[1]+(b[1]-a[1])*i/n);len+=d;used.add(col);}
   function art(g,x,y,s){og.clearRect(0,0,S0,S0);og.globalCompositeOperation='source-over';og.fillStyle=c.base||'#fbf6ea';path(og);og.fill();og.globalCompositeOperation='source-atop';og.drawImage(A,0,0);og.globalCompositeOperation='source-over';
@@ -3144,6 +3160,7 @@ function outfitCanvas(c){const o=c.outfit,T=OPAT[c.id]||'weave',cv=mkCanvas(256,
   if(T==='weave'){weave(.07);placket(a);}
   else if(T==='placket'){weave(.06);placket(a);g.strokeStyle=a;g.lineWidth=1.2;g.globalAlpha=.5;for(let i=0;i<40;i++){const x=40+P()*176,y=P()*256;g.beginPath();g.arc(x,y,5,0,3.14);g.stroke();}g.globalAlpha=1;}
   else if(T==='pinV'){for(let i=0;i<256;i+=8){g.fillStyle=i%16?'rgba(0,0,0,.10)':'rgba(255,255,255,.16)';g.fillRect(i,0,2,256);}placket(a);}
+  else if(T==='ikat'){const cs=[a,lt,'#fbf3df',dk,'#c2323b'];for(let i=0;i<4;i++){const x0=i*64;for(let k=0;k<5;k++){const y0=((k*58+i*29)%290)-30,cc=cs[(i+k)%5];for(let y=0;y<54;y++){const w=22*Math.sin(y/54*Math.PI)+3,j=Math.sin((y+i*7)*1.7)*2.5;g.fillStyle=cc;g.globalAlpha=.9;g.fillRect(x0+32-w+j,y0+y,w*2,1.2);}g.globalAlpha=1;}g.fillStyle='rgba(0,0,0,.18)';g.fillRect(x0,0,2,256);}g.globalAlpha=.25;for(let y=0;y<256;y+=3){g.fillStyle=y%6?'#000':'#fff';g.fillRect(0,y,256,1);}g.globalAlpha=1;weave(.04);}
   else if(T==='stripeV'){for(let i=0;i<8;i++){g.fillStyle=i%2?a:base;g.fillRect(i*32,0,32,256);g.fillStyle='rgba(0,0,0,.2)';g.fillRect(i*32,0,2,256);}weave(.05);}
   else if(T==='bands'){const cs=[base,a,'#fbf6e6','#2f6fb3','#2e9b55','#f2c21e',dk];for(let i=0;i<16;i++){const y=i*16;g.fillStyle=cs[(i*3+(i%2))%cs.length];g.fillRect(0,y,256,16);if(i%3===1){g.strokeStyle='#fbf6e6';g.lineWidth=2;g.beginPath();for(let x=0;x<=256;x+=8)g.lineTo(x,y+(x/8%2?3:13));g.stroke();}if(i%3===2){g.fillStyle='#1d2433';for(let x=4;x<256;x+=16){g.beginPath();g.moveTo(x,y+8);g.lineTo(x+4,y+3);g.lineTo(x+8,y+8);g.lineTo(x+4,y+13);g.fill();}}}}
   else if(T==='plaid'){const d2=lumB>.5?'rgba(40,40,60,.35)':'rgba(0,0,0,.42)';for(let i=0;i<4;i++){g.fillStyle=d2;g.fillRect(i*64+8,0,22,256);g.fillRect(0,i*64+8,256,22);}g.strokeStyle='rgba(255,255,255,.5)';g.lineWidth=2;for(let i=0;i<4;i++){g.beginPath();g.moveTo(i*64+46,0);g.lineTo(i*64+46,256);g.moveTo(0,i*64+46);g.lineTo(256,i*64+46);g.stroke();}weave(.05);}
@@ -3168,6 +3185,58 @@ function outfitTex(c,rep){const k=c.id+rep;if(OTEX[k])return OTEX[k];if(!OTEX[c.
     S0.map=outfitTex(c,1);S0.color.set(0xffffff);S0.needsUpdate=true;const topM=mat(c.outfit.top,null,{r:.8,ds:true});
     av.wear.children.forEach(m=>{if(m.material===topM){if(!OROBE[c.id])OROBE[c.id]=new THREE.MeshStandardMaterial({map:outfitTex(c,2),side:THREE.DoubleSide,roughness:.8});m.material=OROBE[c.id];}});}catch(e){}};}
 try{[staff,typeof crowd!=='undefined'?crowd:[]].forEach(L=>L.forEach(st=>{const id=st.av&&st.av.outfitId;if(id){const c=C.find(o=>o.id===id);if(c)dress(st.av,c);}}));}catch(e){}
+
+// ================= CENTRAL ASIA: Uzbekistan, Kazakhstan, Kyrgyzstan, Tajikistan =================
+Object.assign(ROBE,{uz:'long',kz:'long',kg:'long',tj:'dress'});
+Object.assign(OPAT,{uz:'ikat',kz:'swirl',kg:'medal',tj:'floral'});
+Object.assign(OUTFITX,{
+uz:{pts:[['head','도프','네모난 모양으로 접을 수 있는 수놓은 모자예요. 흰 실로 놓은 무늬는 고추나 아몬드 모양으로, 나쁜 기운을 막아 준다고 해요.'],['chest','이카트 무늬','실을 먼저 묶어 물들인 뒤에 짜서, 무늬 가장자리가 구름처럼 번져 보여요.'],['waist','허리 수건 벨보그','네모난 천을 세모로 접어 허리에 묶어요.']],q:['이카트 천의 무늬 가장자리가 번진 듯 보이는 까닭은?',['실을 먼저 물들인 뒤에 짜서','비를 맞아서','물감이 모자라서'],'맞아요! 우즈베크 사람들은 이 무늬를 "아브르반드(구름 묶기)"라고 불러요.']},
+kz:{pts:[['chest','숫양 뿔 무늬','빙글 말린 "코시카르 무이즈" 무늬는 가축이 늘고 살림이 넉넉해지기를 바라는 뜻이에요.'],['head','모자','남자는 펠트 모자 칼팍이나 둥근 모자 타키야를 쓰고, 신부는 높고 뾰족한 사우켈레를 써요.'],['waist','허리띠','말을 탈 때 긴 옷자락이 벌어지지 않게 허리띠를 매요.']],q:['카자흐 옷에 많은 빙글 말린 무늬는 무엇을 본떴을까요?',['숫양의 뿔','물고기 비늘','눈송이'],'맞아요! 양과 말을 기르며 초원을 옮겨 다닌 유목 생활에서 나온 무늬예요.']},
+kg:{pts:[['head','악 칼팍','흰 양털 펠트로 만든 높은 모자예요. 눈 덮인 톈산산맥 봉우리를 닮았다고 해요.'],['chest','차판','솜을 넣어 누빈 긴 겉옷으로, 높은 산의 추위를 막아 줘요.'],['feet','가죽 장화','말을 타고 산길을 다니기 좋은 목 긴 장화를 신어요.']],q:['악 칼팍은 무엇으로 만들까요?',['흰 양털 펠트','종이','대나무'],'맞아요! 펠트는 여름에는 시원하고 겨울에는 따뜻해요. 악 칼팍 만들기는 2019년 유네스코 인류무형유산이 되었어요.']},
+tj:{pts:[['chest','차칸 자수','해, 꽃, 별 무늬를 붉은색과 여러 빛깔 실로 큼직하게 수놓아요.'],['head','수놓은 모자 토키','차칸 옷에는 같은 무늬를 수놓은 모자를 쓰고 그 위에 머릿수건을 둘러요.'],['legs','바지 에조르','긴 원피스 아래에 발목까지 오는 바지를 받쳐 입어요.']],q:['차칸 자수에 많이 놓는 무늬는?',['해와 꽃','자동차','건물'],'맞아요! 자연을 닮은 무늬에 좋은 일이 생기기를 바라는 마음을 담았어요. 차칸 자수는 2018년 유네스코 인류무형유산이 되었어요.']}});
+Object.assign(RECIPES,{
+uz:{place:'사마르칸트 잔칫집 마당',who:'루스탐 아저씨 · 플로프 요리사 오시파즈',face:'👨‍🍳',eat:'완성! 큰 접시 "랴간"에 수북이 담아 여럿이 둘러앉아 함께 먹어요. 우즈베키스탄에서는 결혼식이나 명절 아침에 수백 명이 먹을 플로프를 커다란 솥 하나에 지어요. "오시 볼순(맛있게 드세요)!"',
+ steps:[
+ {t:'채소 썰기',s:'chop',say:'앗살로무 알라이쿰! 플로프에 넣을 양파와 당근을 썰어요.',items:[['양파','veg',ONI,3],['노란 당근','long','#f2b21e',4]],fact:'플로프에는 당근이 쌀만큼 많이 들어가요. 우즈베키스탄에서는 단맛이 좋은 노란 당근을 길쭉하게 채 썰어 써요.'},
+ {t:'지르박 볶기',s:'mix',ves:'pot',say:'무쇠솥 카잔에 기름을 달구고 재료를 넣어 저으며 볶아요.',items:[['기름','bottle',OIL],['양고기','chunk','#b5653f'],['양파','veg',ONI],['노란 당근','long','#f2b21e'],['큐민(지라)','spice','#8a6a2e']],n:3,res:'#c9762e',fact:'고기와 채소를 볶아 만든 이 바탕을 "지르박"이라고 해요. 플로프의 맛은 지르박에서 정해져요.'},
+ {t:'켜켜이 쌓기',s:'stack',ves:'pot',layers:[['지르박(고기와 당근)','#c9762e','chunk','지르박이 맨 아래에 있어야 해요.'],['씻은 쌀','#fbf6e6','grain','쌀은 젓지 않고 위에 고르게 덮어요.'],['통마늘','#f1e6cf','ring'],['뜨거운 물','#cfe6f2','liquid']],say:'플로프는 섞지 않고 솥에 차례로 쌓아요. 아래부터 순서대로 넣어 봐요.',fact:'쌀을 넣은 뒤에는 젓지 않아요. 아래의 고기 국물이 김이 되어 올라오면서 쌀을 익혀요.'},
+ {t:'뜸 들이기',s:'wait',ves:'lid',secs:6,clock:25,unit:'분',raw:'#e8c06a',res:'#e8c06a',gl:'뜸',start:'눌러서 뚜껑을 덮어요',view:{v:'none',l:[['rice','#e8c06a',1,0,0,0,{s:1.25}]]},say:'뚜껑을 덮고 약한 불에서 뜸을 들여요. 초록 칸에서 열어요!',fact:'플로프를 짓고 나누는 문화는 2016년 유네스코 인류무형유산이 되었어요. 큰 잔치의 플로프는 전문 요리사 "오시파즈"가 맡아요.'},
+ {t:'담기',s:'top',base:{v:'platter',l:[['rice','#e8c06a',1]]},items:[['양고기','chunk','#b5653f',3,{s:1.5}],['통마늘','dots','#f1e6cf',1],['허브','leaf',GRN,2]],say:'솥을 뒤집듯 퍼서 큰 접시에 담고, 고기와 통마늘을 맨 위에 올려요.',fact:'지역마다 플로프가 달라요. 사마르칸트에서는 켜를 그대로 살려 담고, 타슈켄트에서는 섞어서 담아요.'}]},
+kz:{place:'초원의 유르트 부엌',who:'아이굴 할머니 · 손님맞이의 달인',face:'👵',eat:'완성! 바우르삭은 잔칫상 "다스타르한"에 빠지지 않아요. 우유를 넣은 차와 함께 내고, 손님이 오면 상 위에 가득 흩어 놓아요. "아스 볼슨(맛있게 드세요)!"',
+ dish:{l:[['disc','#d9a04a',6,.55,-.1,0,{s:.8,m:.3}],['tea','#d9c2a0',1,0,.68,.52]]},steps:[
+ {t:'반죽하기',s:'mix',say:'살레메트시즈 베! 그릇에 재료를 넣고 저어서 반죽을 만들어요.',items:[['밀가루','powder',FLOUR],['따뜻한 우유','liquid',MILK],['이스트','powder','#e2d2a0'],['설탕','powder',SALT],['소금','powder',SALT]],n:3,res:DG,fact:'유목 생활을 한 카자흐 사람들은 화덕이 없어도 만들 수 있게 반죽을 기름에 튀겼어요.'},
+ {t:'부풀리기',s:'wait',ves:'lid',secs:6,clock:60,unit:'분',raw:DG,res:DG,gl:'부풀기',start:'눌러서 덮어 둬요',view:{v:'none',l:[['disc',DG,1,0,0,0,{s:1.25}]]},say:'반죽을 덮어 따뜻한 곳에 둬요. 알맞게 부풀면(초록 칸) 눌러서 열어요!',fact:'이스트가 반죽 속에 공기 방울을 만들어 바우르삭이 폭신해져요.'},
+ {t:'밀기',s:'roll',shape:'round',n:2,col:DG,say:'밀대로 반죽을 도톰하게 밀어요. 그런 다음 작게 떼어 내요.',fact:'바우르삭은 동그란 모양, 네모난 모양, 세모난 모양 등 집집마다 달라요.'},
+ {t:'튀기기',s:'cook',ves:'oil',item:'disc',n:4,raw:DG,done:'#d9a04a',scale:.8,label:'바우르삭 반죽',say:'뜨거운 기름에 넣고, 노릇하게 부풀면 눌러서 건져요. 너무 늦으면 타요!',fact:'동그랗고 노란 바우르삭은 해를 닮았다고 해요. 고기 국수 요리 베시바르막과 함께 카자흐 잔치의 대표 음식이에요.'}]},
+kg:{place:'송쿨 호숫가 유르트',who:'누르란 아저씨 · 양치기',face:'👨‍🍳',eat:'완성! "베시바르막"은 "다섯 손가락"이라는 뜻이에요. 옛날에는 손으로 먹었기 때문이에요. 고기를 삶은 국물 "쇼르포"는 그릇에 따로 담아 함께 마셔요. 귀한 손님이 오면 꼭 대접하는 음식이에요.',
+ dish:{l:[['noodle','#ead9a8',1,0,0,0,{s:1.2}],['chunk','#9a5a3a',4,.3,0,0,{s:1.3}]]},steps:[
+ {t:'고기 삶기',s:'mix',ves:'pot',say:'살람! 큰 솥에 고기를 넣고 천천히 저으며 푹 삶아요.',items:[['양고기','chunk','#b5653f'],['물','liquid',WAT],['양파','veg',ONI],['소금','powder',SALT]],n:3,res:'#d9c2a0',fact:'키르기스 사람들은 높은 산 풀밭 "자일로"에서 양과 말을 길러요. 고기는 양념을 거의 하지 않고 오래 삶아요.'},
+ {t:'반죽 밀기',s:'roll',shape:'round',n:2,col:DG,say:'밀가루 반죽을 밀대로 얇고 넓게 밀어요.',fact:'반죽은 밀가루, 달걀, 물, 소금만으로 만들어요. 종잇장처럼 얇게 미는 것이 솜씨예요.'},
+ {t:'썰기',s:'chop',say:'얇게 민 반죽과 양파를 썰어요.',items:[['민 반죽','long',DG,4],['양파','veg',ONI,3]],fact:'키르기스스탄에서는 국수를 가늘게 썰고, 이웃 카자흐스탄에서는 넓적한 네모로 썰어요.'},
+ {t:'담기',s:'top',base:{l:[['noodle','#ead9a8',1]]},items:[['삶은 고기','chunk','#9a5a3a',4,{s:1.4}],['양파 소스','dots',ONI,1],['파','leaf',GRN,2]],say:'고기 국물에 삶은 국수를 담고, 잘게 썬 고기와 양파 소스를 올려요.',fact:'잔치에서는 어른과 손님에게 가장 좋은 부위를 먼저 드려요. 고기를 잘게 써는 일은 젊은 사람들이 맡아요.'}]},
+tj:{place:'두샨베 찻집 초이호나',who:'파르비즈 아저씨 · 찻집 요리사',face:'👨‍🍳',eat:'완성! 쿠루토브는 커다란 나무 그릇 하나에 담아 여럿이 둘러앉아 손으로 함께 먹어요. "쿠루트"는 말린 요구르트, "오브"는 물이라는 뜻이에요. "이슈티호이 소프(맛있게 드세요)!"',
+ dish:{l:[['stew','#f3ecd8',1,0,0,0,{s:1.2}],['chunk','#d9a04a',4,.3,0,0,{s:1.1}]]},steps:[
+ {t:'쿠루트 풀기',s:'mix',say:'살롬! 단단한 쿠루트를 따뜻한 물에 넣고 저어서 풀어요.',items:[['쿠루트(말린 요구르트)','chunk','#f6f1e2'],['따뜻한 물','liquid',WAT],['소금','powder',SALT]],n:3,res:'#f3ecd8',fact:'쿠루트는 요구르트의 물기를 빼고 소금을 넣어 동그랗게 빚어 말린 것이에요. 오래 두고 먹을 수 있어서 먼 길을 갈 때 챙겼어요.'},
+ {t:'채소 썰기',s:'chop',say:'위에 올릴 채소를 썰어요.',items:[['양파','veg',ONI,3],['토마토','veg',TOM,3],['오이','long','#6aa84a',4]],fact:'타지키스탄은 나라 땅의 90%가 넘게 산이에요. 여름 골짜기에서는 달고 향이 진한 채소와 과일이 자라요.'},
+ {t:'빵 넣고 올리기',s:'top',base:{l:[['stew','#f3ecd8',1]]},items:[['파티르 빵 조각','chunk','#d9a04a',4,{s:1.3}],['토마토','chunk',TOM,2],['양파','dots',ONI,1],['허브','leaf',GRN,2]],say:'겹겹이 결이 있는 빵 "파티르"를 손으로 찢어 쿠루트 물에 넣고, 채소를 올려요.',fact:'마지막에 뜨겁게 달군 기름을 한 번 끼얹어요. 빵이 쿠루트 물을 머금어 촉촉하고 새콤해져요.'}]}});
+Object.assign(CULT,{
+uz:{t:'수자니 자수 놓기',e:'🌺',fin:'final',place:'부하라 자수 공방',who:'딜노자 할머니 · 수자니 장인',face:'👵',intro:'수자니는 무명이나 비단 천에 해, 달, 꽃, 석류를 큼직하게 수놓은 우즈베키스탄의 벽걸이 천이에요. "수잔"은 바늘이라는 뜻이에요. 수틀에 끼운 천에 직접 수를 놓아 봐요.',doneTitle:'수자니 완성!',eat:'천 위에 꽃밭이 피었어요! 수자니는 벽에 걸거나 이불과 요람을 덮는 데 써요. 옛날에는 딸이 태어나면 어머니가 수를 놓기 시작해서, 시집갈 때 살림으로 들려 보냈어요.',steps:[
+ {t:'수자니의 뜻',s:'choose',q:'옛날 수자니는 주로 언제 쓰려고 만들었을까요?',o:[['딸의 결혼 살림으로','💍'],['비 올 때 우산으로','☔'],['물고기 그물로','🎣']],a:0,no:'어머니가 딸을 위해 오랫동안 준비한 것이에요.',say:'앗살로무 알라이쿰! 수를 놓기 전에 하나 물어볼게. 옛날에는 수자니를 언제 쓰려고 만들었을까?',fact:'맞아요! 가족과 이웃이 천을 여러 폭으로 나누어 수놓은 뒤 이어 붙였어요. 그래서 이음매에서 무늬가 살짝 어긋나기도 해요.'},
+ {t:'수놓기',s:'stitch',palette:['#c2323b','#e8762e','#f2c14e','#2e7fb8','#2e9b55','#7a2f5a','#1d2433'],need:16,cloth:['#fbf3df','#eadcbc'],dash:'rgba(90,50,20,.75)',say:'왼쪽에서 실 색을 고르고, 천에 그려진 꽃잎을 눌러 수를 놓아요. 16곳 이상, 네 가지 색 이상으로 꾸며 봐요.',fact:'가운데 둥근 무늬는 해나 달을, 석류는 자손이 많기를, 고추는 나쁜 기운을 막아 주기를 바라는 뜻이에요.'}]},
+kz:BQ('kz','돔브라 퀴 연주','🪕','알마티 음악 학교 연습실','다니야르 선생님 · 돔브라 연주자','🧑‍🎤','돔브라는 줄이 두 개뿐인 카자흐스탄의 악기예요. 노랫말 없이 돔브라만으로 이야기를 들려주는 곡을 "퀴"라고 해요. 말발굽 소리, 바람 소리, 기쁨과 슬픔을 두 줄로 그려 내요.','돔브라의 줄은 몇 개일까요?',[['두 개','✌️'],['여섯 개','🎸'],['스무 개','🎼']],0,'살레메트시즈 베! 연주하기 전에 문제 하나. 돔브라의 줄은 몇 개일까요?','맞아요, 두 줄이에요! 줄이 두 개뿐이어도 손가락으로 튕기고 훑으며 아주 빠른 곡을 연주해요.','동그라미가 흰 선에 닿을 때 눌러요. 왼쪽은 굵은 줄, 오른쪽은 가는 줄이에요. 말이 달리는 박자를 느껴 봐요!','돔브라 퀴 연주는 2014년 유네스코 인류무형유산이 되었어요. 카자흐스탄에는 "진짜 카자흐인은 돔브라"라는 말이 있을 만큼 사랑받는 악기예요.','돔브라 연주 성공!','초원을 달리는 말발굽 소리가 들리는 것 같아요! 카자흐스탄에서는 7월 첫째 일요일을 "돔브라의 날"로 기념해요.'),
+kg:{t:'시르닥 무늬 만들기',e:'🧶',fin:'final',place:'나린 지방 유르트 안',who:'굴나라 할머니 · 펠트 장인',face:'👵',intro:'시르닥은 양털 펠트로 만든 키르기스스탄의 깔개예요. 색이 다른 펠트 두 장을 겹쳐 무늬를 오려 낸 뒤, 서로 바꿔 끼워 꿰매요. 그래서 무늬가 거울처럼 맞서요. 네 방향으로 대칭인 무늬를 만들어 봐요.',doneTitle:'시르닥 완성!',eat:'튼튼한 시르닥이 완성됐어요! 잘 만든 시르닥은 수십 년을 쓴다고 해요. 유르트 바닥에 깔면 땅의 찬 기운을 막아 줘요. 시르닥 만들기는 2012년 유네스코 긴급보호 무형유산에 올랐어요.',steps:[
+ {t:'무엇으로 만들까',s:'choose',q:'시르닥은 무엇으로 만들까요?',o:[['양털을 다져 만든 펠트','🐑'],['대나무 껍질','🎋'],['비닐','🛍️']],a:0,say:'살람! 시르닥을 만들기 전에 문제 하나. 시르닥은 무엇으로 만들까요?',fact:'맞아요! 양털을 펴서 뜨거운 물을 뿌리고 돌돌 말아 오랫동안 굴리면 털이 엉겨 단단한 펠트가 돼요.'},
+ {t:'대칭 무늬 그리기',s:'paint',sym:4,shape:'rug',base:'#a8322a',palette:['#f6efe2','#1d2c5a','#f2c14e','#2e7f4f','#5a2a1a','#e8762e'],brush:15,need:900,what:'깔개 위를 끌어서 무늬를 그려요. 한 번 그으면 네 방향으로 함께 그려져요',say:'색을 고르고 깔개 위에 손가락으로 끌어 보세요. 숫양 뿔처럼 빙글 말린 무늬를 그리면 시르닥다워져요!',fact:'시르닥 무늬에는 숫양의 뿔, 새의 날개, 산, 물결처럼 유목 생활에서 본 것들이 담겨 있어요.'}]},
+tj:{t:'나브루즈 수말라크 젓기',e:'🌱',place:'봄맞이 마을 마당',who:'마디나 아주머니 · 마을 잔치 준비 모임',face:'👩',intro:'나브루즈는 낮과 밤의 길이가 같아지는 3월 21일 무렵에 맞는 봄의 새해예요. 타지키스탄에서는 밀 싹으로 달콤한 죽 "수말라크"를 쑤어 이웃과 나눠요. 설탕을 넣지 않아도 달아요.',doneTitle:'수말라크 완성!',eat:'밤새 저은 수말라크가 완성됐어요! 아침이 되면 이웃들이 그릇을 들고 와 조금씩 나눠 가요. 나브루즈는 중앙아시아와 이란 등 여러 나라가 함께 유네스코 인류무형유산에 올린 명절이에요.',
+ dish:{l:[['stew','#8a5a2e',1,0,0,0,{s:1.25}]]},steps:[
+ {t:'나브루즈',s:'choose',q:'나브루즈는 어느 계절의 시작을 축하할까요?',o:[['봄','🌱'],['가을','🍂'],['겨울','❄️']],a:0,say:'살롬! 곧 나브루즈예요. 나브루즈는 어느 계절의 시작을 축하하는 날일까요?',fact:'맞아요! "나브루즈"는 "새날"이라는 뜻이에요. 3천 년도 더 전부터 이어 온 봄맞이 명절이에요.'},
+ {t:'솥에 넣고 젓기',s:'mix',ves:'pot',say:'큰 솥에 재료를 넣고 저어요. 바닥이 눋지 않게 쉬지 않고 저어야 해요.',items:[['밀 싹을 짠 즙','liquid','#b9c98a'],['밀가루','powder',FLOUR],['기름','bottle',OIL],['물','liquid',WAT],['깨끗한 조약돌','chunk','#b9b6ae','돌이 솥 바닥을 굴러다니며 눋지 않게 해 줘요.']],n:4,res:'#8a5a2e',fact:'솥 바닥에 깨끗한 조약돌이나 호두를 넣어요. 저을 때 굴러다니며 바닥이 타지 않게 해 줘요.'},
+ {t:'밤새 끓이기',s:'wait',ves:'fire',secs:7,clock:12,unit:'시간',gl:'졸이기',start:'눌러서 불 위에 올려요',view:{v:'none',l:[['stew','#8a5a2e',1,0,0,0,{s:1.25}]]},say:'장작불에서 밤새 끓여요. 알맞게 졸아 초록 칸에 오면 눌러서 불에서 내려요!',fact:'수말라크는 온 마을 사람들이 번갈아 저으며 노래하고 이야기를 나누며 만들어요. 저으면서 소원을 빌기도 해요.'}]}});
+function centralInit(){Object.assign(EXP,{
+ uz:{k:'story',t:'수자니 자수 놓기',e:'🌺',intro:'',steps:[{t:'choice',q:'수자니의 "수잔"은 무슨 뜻일까요?',o:['바늘','구름','말'],a:0,ok:'맞아요. 바늘로 놓은 수라는 뜻이에요.',e:'🪡'}]},
+ kz:{k:'rhythm',t:'돔브라 퀴 연주',e:'🪕',intro:'',bpm:96,div:2,bg:'#1b2f4a',keys:[{n:'굵은 줄 (둥)',c:'#c9952e',snd:'low'},{n:'가는 줄 (딩)',c:'#2fa0d8',snd:'tick'}],pat:['a.b.a.b.','a.bba.b.','a.b.a.bb','aab.aab.'],lyric:['둥 · 딩 · 둥 · 딩','둥 · 딩딩 둥 · 딩','둥 · 딩 · 둥 · 딩딩','둥둥 딩 · 둥둥 딩'],hint:'동그라미가 흰 선에 닿을 때 눌러요.'},
+ kg:{k:'story',t:'시르닥 무늬 만들기',e:'🧶',intro:'',steps:[{t:'choice',q:'시르닥은 무엇으로 만들까요?',o:['양털 펠트','대나무','비닐'],a:0,ok:'맞아요. 양털을 다져 만든 펠트예요.',e:'🐑'}]},
+ tj:{k:'story',t:'나브루즈 수말라크 젓기',e:'🌱',intro:'',steps:[{t:'choice',q:'나브루즈는 어느 계절의 시작일까요?',o:['봄','가을','겨울'],a:0,ok:'맞아요. 봄의 새해예요.',e:'🌱'}]}});}
 
 // ================= SIGNATURE EXPERIENCES (one per country) =================
 const EMOJI_FONT='"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';
@@ -3666,7 +3735,7 @@ let photoBusy=false;function photoTime(){if(photoBusy)return;photoBusy=true;clos
   const cd=$('#countdown');let n=3;cd.hidden=false;cd.textContent=n;sfx('pop');const iv=setInterval(()=>{n--;if(n>0){cd.textContent=n;sfx('pop');}else{clearInterval(iv);cd.hidden=true;document.body.classList.add('photo');emote(2);sfx('ding');
     setTimeout(()=>{document.body.classList.remove('photo');photoBusy=false;cam.dist=coarse?8:7.2;cam.pitch=.3;toast('지금 화면을 캡처하면 축제 사진으로 남길 수 있어요');},4200);}},800);}
 
-cultInit();decoBgInit();
+centralInit();cultInit();decoBgInit();
 // ================= DIRECTORY & MAP =================
 let dirMode='walk';
 function renderDir(){const qy=$('#dirSearch').value.trim();let html='';
@@ -3786,7 +3855,7 @@ let pushT=null;function pushPassport(){if(!db||!myId||!S.me)return;clearTimeout(
 function areaName(){const x=pl.x,z=pl.z;if(curPOI&&curPOI.k==='booth'){const c=booths[curPOI.i].c;return [c.name+' 부스 앞',CT[c.ct].n+' 거리 · '+EXP[c.id].t+' · '+c.food.name];}
   if(z>25.5)return ['축제장 입구','포토존 · 순간이동 문 · 축제 안내'];if(z<-19.5&&Math.abs(x)<9)return ['세계 문화 공연 무대 앞','지금 공연 · '+PERF[perfIdx].t];
   if(Math.abs(x)<25&&Math.abs(z)<17)return ['세계 놀이마당 잔디밭','차기 · 팽이 · 던지기 · 연날리기 · 만칼라 마당'];
-  let best=null,bd=1e9;booths.forEach(b=>{const d=Math.hypot(b.x-x,b.z-z);if(d<bd){bd=d;best=b;}});if(best&&bd<9)return [CT[best.c.ct].n+' 거리',best.c.name+' 부스 근처'];return ['세계 문화 축제 광장','37개 나라 부스'];}
+  let best=null,bd=1e9;booths.forEach(b=>{const d=Math.hypot(b.x-x,b.z-z);if(d<bd){bd=d;best=b;}});if(best&&bd<9)return [CT[best.c.ct].n+' 거리',best.c.name+' 부스 근처'];return ['세계 문화 축제 광장','41개 나라 부스'];}
 
 // ================= ENTRY =================
 let draft=null;
